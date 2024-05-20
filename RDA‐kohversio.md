@@ -1,5 +1,3 @@
-# RDA-konversio
-
 1. Luo hakemisto /var/spool/koha/rda-conversion/
 2. Aja 
 ```shell
@@ -15,5 +13,3 @@ perl -I ~/koha-suomi-marc-conversion-tool/ ~/koha-suomi-marc-conversion-tool/Con
 ```shell
 perl -I ~/koha-suomi-marc-conversion-tool/ ~/koha-suomi-marc-conversion-tool/Converter/scripts/import_records.pl -d <INPUT_PATH> --commit --batch_size <number>
 ```
-
-# YSO-konversio
