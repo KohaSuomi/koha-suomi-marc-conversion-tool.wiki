@@ -22,3 +22,6 @@ PERL5LIB=/home/koha/Koha:/home/koha/koha-suomi-messaging:/home/koha/koha-suomi-m
 ```shell
 00 22 * * *        $TRIGGER cronjobs/import_records.pl -d <INPUT_PATH> --matcher_id <number> --commit --skip_bb
 ```
+
+## Ongelmatilanteet
+Ongelmatilanteet todennäköisesti liittyvät tietueisiin ja niiden kenttiin. Pitää korjata tietueet ja ajaa uudestaan.
