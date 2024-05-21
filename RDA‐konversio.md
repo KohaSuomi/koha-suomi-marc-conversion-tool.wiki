@@ -6,5 +6,5 @@
 3. Aja tietueet välivarastoon ja sieltä Kohaan
 
 ```shell
-perl -I ~/koha-suomi-marc-conversion-tool/ ~/koha-suomi-marc-conversion-tool/Converter/scripts/import_records.pl -d <INPUT_PATH> --matcher_id <number> --commit --batch_size <number> --skip_bb
+perl -I ~/koha-suomi-marc-conversion-tool/ ~/koha-suomi-marc-conversion-tool/Converter/scripts/import_records.pl -d <INPUT_PATH> --matcher_id <number> --commit --skip_bb
 ```
