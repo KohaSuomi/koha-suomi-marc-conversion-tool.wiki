@@ -24,4 +24,4 @@ PERL5LIB=/home/koha/Koha:/home/koha/koha-suomi-messaging:/home/koha/koha-suomi-m
 ```
 
 ## Ongelmatilanteet
-Ongelmatilanteet todennäköisesti liittyvät tietueisiin ja niiden kenttiin. Pitää korjata tietueet ja ajaa uudestaan.
+Ongelmatilanteet todennäköisesti liittyvät tietueisiin ja niiden kenttiin. Pitää korjata tietueet ja ajaa uudestaan. Ehkä kannattaa listata biblionumerit ylös ja ajaa konversio uudestaan vaan ongelmallisille.
