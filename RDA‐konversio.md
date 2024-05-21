@@ -17,7 +17,7 @@ PERL5LIB=/home/koha/Koha:/home/koha/koha-suomi-messaging:/home/koha/koha-suomi-m
 ```shell
 00 22 20 5 *        $TRIGGER cronjobs/convert_all_rda.sh /var/spool/koha/rda-conversion/
 ```
-3. Odota että konversio on päättynyt ja ajasta tietueiden ajo alkamaan iltaisin. Skripti lopettaa seuraavana aamuna klo 4.
+3. Odota, että konversio on päättynyt ja ajasta tietueiden ajo alkamaan iltaisin. Skripti lopettaa seuraavana aamuna klo 4.
 
 ```shell
 00 22 * * *        $TRIGGER cronjobs/import_records.pl -d <INPUT_PATH> --matcher_id <number> --commit --skip_bb
