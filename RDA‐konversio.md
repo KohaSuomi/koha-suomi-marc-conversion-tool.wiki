@@ -1,5 +1,5 @@
 ## Testatessa
-1. Luo hakemisto /dev/shm/rda-conversion/
+1. Luo hakemisto /dev/shm/rda-conversion/ **Huom!! Kirjoitetaan /dev/shm:lle!!**
 2. Testitietueiden ajaminen tiedostosta.
 ```shell
 ~/koha-suomi-marc-conversion-tool/Converter/scripts/convert_all_rda.sh /var/spool/koha/rda-conversion/ <FILE_PATH>
