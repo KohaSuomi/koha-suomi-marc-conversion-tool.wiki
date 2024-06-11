@@ -15,7 +15,7 @@ PERL5LIB=/home/koha/Koha:/home/koha/koha-suomi-messaging:/home/koha/koha-suomi-m
 ```
 2. Ajasta konversio aloittamaan kerran.
 ```shell
-00 22 20 5 *        $TRIGGER cronjobs/convert_all_rda.sh /dev/shm/rda-conversion/
+00 22 20 5 *        $TRIGGER cronjobs/convert_all_rda.sh /var/spool/koha/rda-conversion/
 ```
 3. Odota, että konversio on päättynyt ja ajasta tietueiden ajo alkamaan iltaisin. Skripti lopettaa seuraavana aamuna klo 4.
 
