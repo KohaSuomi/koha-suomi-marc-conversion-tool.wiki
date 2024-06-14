@@ -13,7 +13,7 @@ perl -I ~/koha-suomi-marc-conversion-tool/ ~/koha-suomi-marc-conversion-tool/Con
 ```shell
 PERL5LIB=/home/koha/Koha:/home/koha/koha-suomi-messaging:/home/koha/koha-suomi-marc-conversion-tool
 ```
-2. Ajasta konversio aloittamaan kerran.
+2. Ajasta konversio aloittamaan kerran. Tarkista seuraavana päivänä tilanne, anna ajaa loppuun jos vielä kesken.
 ```shell
 00 22 20 5 *        $TRIGGER cronjobs/convert_all_rda.sh /var/spool/koha/rda-conversion/
 ```
