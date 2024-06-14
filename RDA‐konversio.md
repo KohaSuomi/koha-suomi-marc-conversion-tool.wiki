@@ -18,12 +18,21 @@ PERL5LIB=/home/koha/Koha:/home/koha/koha-suomi-messaging:/home/koha/koha-suomi-m
 00 22 20 5 *        $TRIGGER cronjobs/convert_all_rda.sh /var/spool/koha/rda-conversion/
 ```
 3. Odota, että konversio on päättynyt ja ajasta tietueiden ajo alkamaan iltaisin. Skripti lopettaa seuraavana aamuna klo 4.
+   - "matcher_id"-vivun tuotantoarvot:
+      - Täti: 10
+      - OUTI: 3
+      - Siili: 3
+      - Kyyti: 3
+      - Lumme: 3
+      - Helle: 3
+      - Vaara: 8
+      - Lappi: 9
+   - "--commit"-vipu kommitoi tietueet Kohaan, eli ne siirtyvät suoraan välivarastosta paikoilleen.
+   - "--skip_bb"-vipu skippaa tietueet valutuksesta, "koha_plugin_fi_kohasuomi_broadcastbiblios_log"-tauluun tulee merkintä ja valutus lähtee etsimään uudempia päivityksiä.
 
 ```shell
 00 22 * * *        $TRIGGER cronjobs/import_records.pl -d <INPUT_PATH> --matcher_id <number> --commit --skip_bb
 ```
-* "--commit"-vipu kommitoi tietueet Kohaan, eli ne siirtyvät suoraan välivarastosta paikoilleen.
-* "--skip_bb"-vipu skippaa tietueet valutuksesta, "koha_plugin_fi_kohasuomi_broadcastbiblios_log"-tauluun tulee merkintä ja valutus lähtee etsimään uudempia päivityksiä.
 
 ## Ongelmatilanteet
 Ongelmatilanteet todennäköisesti liittyvät tietueisiin ja niiden kenttiin. Pitää korjata tietueet ja ajaa uudestaan. Ehkä kannattaa listata biblionumerit ylös ja ajaa konversio uudestaan vaan ongelmallisille.
