@@ -22,6 +22,8 @@ PERL5LIB=/home/koha/Koha:/home/koha/koha-suomi-messaging:/home/koha/koha-suomi-m
 ```shell
 00 22 * * *        $TRIGGER cronjobs/import_records.pl -d <INPUT_PATH> --matcher_id <number> --commit --skip_bb
 ```
+* "--commit"-vipu kommitoi tietueet Kohaan, eli ne siirtyvät suoraan välivarastosta paikoilleen.
+* "--skip_bb"-vipu skippaa tietueet valutuksesta, koha_plugin_fi_kohasuomi_broadcastbiblios_log-tauluun tulee merkintä ja valutus lähtee etsimään uudempia päivityksiä.
 
 ## Ongelmatilanteet
 Ongelmatilanteet todennäköisesti liittyvät tietueisiin ja niiden kenttiin. Pitää korjata tietueet ja ajaa uudestaan. Ehkä kannattaa listata biblionumerit ylös ja ajaa konversio uudestaan vaan ongelmallisille.
