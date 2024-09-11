@@ -27,6 +27,8 @@ PERL5LIB=/home/koha/Koha:/home/koha/koha-suomi-messaging:/home/koha/koha-suomi-m
       - Helle: 3
       - Vaara: 8
       - Lappi: 9
+      - Vaski: 3
+      - Kirkes: 3
    - "--commit"-vipu kommitoi tietueet Kohaan, eli ne siirtyvät suoraan välivarastosta paikoilleen.
    - "--skip_bb"-vipu skippaa tietueet valutuksesta, "koha_plugin_fi_kohasuomi_broadcastbiblios_log"-tauluun tulee merkintä ja valutus lähtee etsimään uudempia päivityksiä.
 
