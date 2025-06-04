@@ -18,6 +18,7 @@
    * Lappi: 9
    * Vaski: 3
    * Kirkes: 3
+   * Lastu: 3
 
 ## Ongelmatilanteet
 Ongelmatilanteet todennäköisesti liittyvät tietueisiin ja niiden kenttiin. Pitää korjata tietueet ja ajaa uudestaan. Ehkä kannattaa listata biblionumerit ylös ja ajaa konversio uudestaan vaan ongelmallisille.
