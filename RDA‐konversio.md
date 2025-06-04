@@ -1,12 +1,6 @@
 ## Testatessa
 1. Luo hakemisto /var/spool/koha/rda-conversion/
-2. Testitietueiden ajaminen tiedostosta.
-```shell
-~/koha-suomi-marc-conversion-tool/Converter/scripts/convert_all_rda.sh /var/spool/koha/rda-conversion/ <FILE_PATH>
-```
-3. Testitietueiden ajaminen välivarastoon
-```shell
-perl -I ~/koha-suomi-marc-conversion-tool/ ~/koha-suomi-marc-conversion-tool/Converter/scripts/import_records.pl -d <INPUT_PATH> --matcher_id <number>
+2. Testatessa aja komento `convert_all_rda.sh -d /var/spool/koha/yso-conversion/ -b <testitiedostopolku> -m <matcher_id>`
 ```
 ## Konversiossa
 1. Lisää crontabin PERL5LIBiin konversio-hakemisto, jos se sieltä puuttuu.
